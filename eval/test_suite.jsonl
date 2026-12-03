@@ -1,0 +1,58 @@
+{"question": "How much is the monthly rent?", "filename": "harborview_lease.pdf", "page": 2, "expected": "$1,850"}
+{"question": "What is the late fee if I pay rent on the 6th?", "filename": "harborview_lease.pdf", "page": 2, "expected": "late fee of $75"}
+{"question": "What is the maximum late fee per month?", "filename": "harborview_lease.pdf", "page": 2, "expected": "maximum late fee of $200"}
+{"question": "What happens if my rent check bounces?", "filename": "harborview_lease.pdf", "page": 2, "expected": "returned payment fee of $35"}
+{"question": "How much is the security deposit for the apartment?", "filename": "harborview_lease.pdf", "page": 3, "expected": "$2,000"}
+{"question": "When will I get my apartment deposit back after moving out?", "filename": "harborview_lease.pdf", "page": 3, "expected": "within 30 days after move-out"}
+{"question": "Which utilities does the landlord pay for?", "filename": "harborview_lease.pdf", "page": 4, "expected": "water, sewer and trash"}
+{"question": "Which parking space is assigned to the apartment?", "filename": "harborview_lease.pdf", "page": 4, "expected": "B-14"}
+{"question": "How many pets can I have?", "filename": "harborview_lease.pdf", "page": 5, "expected": "up to 2 pets"}
+{"question": "Can I keep a large dog?", "filename": "harborview_lease.pdf", "page": 5, "expected": "over 60 pounds"}
+{"question": "What number do I call if the heating stops working at night?", "filename": "harborview_lease.pdf", "page": 6, "expected": "555-0142"}
+{"question": "How much warning does the landlord give before coming into my place?", "filename": "harborview_lease.pdf", "page": 6, "expected": "24 hours notice"}
+{"question": "When are quiet hours?", "filename": "harborview_lease.pdf", "page": 7, "expected": "10:00 p.m. to 7:00 a.m."}
+{"question": "Can I vape on my balcony?", "filename": "harborview_lease.pdf", "page": 7, "expected": "including vaping"}
+{"question": "How much does it cost to break the lease early?", "filename": "harborview_lease.pdf", "page": 8, "expected": "$3,700"}
+{"question": "How much notice do I need to give before moving out?", "filename": "harborview_lease.pdf", "page": 8, "expected": "60 days written notice"}
+{"question": "How much does the Kestrel K9 weigh?", "filename": "kestrel_k9_manual.pdf", "page": 1, "expected": "895 grams"}
+{"question": "What comes in the drone box?", "filename": "kestrel_k9_manual.pdf", "page": 1, "expected": "four spare propellers"}
+{"question": "How long can the drone fly on one battery?", "filename": "kestrel_k9_manual.pdf", "page": 2, "expected": "34 minutes"}
+{"question": "How long does it take to charge a drone battery?", "filename": "kestrel_k9_manual.pdf", "page": 2, "expected": "75 minutes"}
+{"question": "How should I store drone batteries for a few weeks?", "filename": "kestrel_k9_manual.pdf", "page": 2, "expected": "40 to 60 percent"}
+{"question": "How high can the drone fly?", "filename": "kestrel_k9_manual.pdf", "page": 3, "expected": "120 meters"}
+{"question": "How much wind can the Kestrel K9 handle?", "filename": "kestrel_k9_manual.pdf", "page": 3, "expected": "38 km/h"}
+{"question": "When should I calibrate the compass?", "filename": "kestrel_k9_manual.pdf", "page": 4, "expected": "more than 50 kilometers"}
+{"question": "How do I know compass calibration worked?", "filename": "kestrel_k9_manual.pdf", "page": 4, "expected": "solid green"}
+{"question": "What is the top speed in Cine mode?", "filename": "kestrel_k9_manual.pdf", "page": 5, "expected": "18 km/h"}
+{"question": "When does the drone fly back home automatically?", "filename": "kestrel_k9_manual.pdf", "page": 5, "expected": "20 percent"}
+{"question": "What does error E-17 mean on the Kestrel K9 drone?", "filename": "kestrel_k9_manual.pdf", "page": 6, "expected": "compass interference"}
+{"question": "What does error E-31 mean on the drone?", "filename": "kestrel_k9_manual.pdf", "page": 6, "expected": "gimbal overload"}
+{"question": "What is the latest Kestrel K9 firmware version?", "filename": "kestrel_k9_manual.pdf", "page": 7, "expected": "2.4.0"}
+{"question": "How often should drone propellers be replaced?", "filename": "kestrel_k9_manual.pdf", "page": 7, "expected": "200 flight hours"}
+{"question": "How long is the drone warranty?", "filename": "kestrel_k9_manual.pdf", "page": 8, "expected": "18-month"}
+{"question": "How long do drone repairs take?", "filename": "kestrel_k9_manual.pdf", "page": 8, "expected": "7 to 10 business days"}
+{"question": "How long can the field app store readings offline?", "filename": "field_app_release_notes.md", "page": 1, "expected": "up to 7 days"}
+{"question": "What does error SYNC-9 mean?", "filename": "field_app_release_notes.md", "page": 1, "expected": "SYNC-9"}
+{"question": "When was version 1.2 of the field app released?", "filename": "field_app_release_notes.md", "page": 1, "expected": "February 14, 2027"}
+{"question": "Who founded Lumora Instruments?", "filename": "lumora_handbook.pdf", "page": 1}
+{"question": "Where is Lumora's headquarters?", "filename": "lumora_handbook.pdf", "page": 1}
+{"question": "How often does the TerraSense T4 report readings?", "filename": "lumora_handbook.pdf", "page": 1}
+{"question": "What are the core working hours?", "filename": "lumora_handbook.pdf", "page": 2}
+{"question": "How many PTO days do full-time employees get per year?", "filename": "lumora_handbook.pdf", "page": 2}
+{"question": "How many unused PTO days can be carried over?", "filename": "lumora_handbook.pdf", "page": 2}
+{"question": "Which form do I use to request time off?", "filename": "lumora_handbook.pdf", "page": 2}
+{"question": "How far in advance must PTO be requested?", "filename": "lumora_handbook.pdf", "page": 2}
+{"question": "How many days a week can I work remotely?", "filename": "lumora_handbook.pdf", "page": 3}
+{"question": "How much is the home office stipend?", "filename": "lumora_handbook.pdf", "page": 3}
+{"question": "What does error LX-403 mean?", "filename": "lumora_handbook.pdf", "page": 3}
+{"question": "What is the VPN gateway address?", "filename": "lumora_handbook.pdf", "page": 3}
+{"question": "What is the daily meal limit for international travel?", "filename": "lumora_handbook.pdf", "page": 4}
+{"question": "When do I need an itemized receipt?", "filename": "lumora_handbook.pdf", "page": 4}
+{"question": "What is the mileage reimbursement rate?", "filename": "lumora_handbook.pdf", "page": 4}
+{"question": "How often are laptops replaced?", "filename": "lumora_handbook.pdf", "page": 5}
+{"question": "What is the minimum password length?", "filename": "lumora_handbook.pdf", "page": 5}
+{"question": "How quickly must a lost laptop be reported?", "filename": "lumora_handbook.pdf", "page": 5}
+{"question": "What does error E-17 mean on the TerraSense T4?", "filename": "lumora_handbook.pdf", "page": 6}
+{"question": "When are tickets escalated to Tier 2?", "filename": "lumora_handbook.pdf", "page": 6}
+{"question": "What is the current firmware version?", "filename": "lumora_handbook.pdf", "page": 6}
+{"question": "When does the on-call rotation change?", "filename": "lumora_handbook.pdf", "page": 6}
